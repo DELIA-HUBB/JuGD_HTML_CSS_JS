@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tienda online JuGD: ropa deportiva con telas respirables y calidad premium. Ofertas, colecciones de mujer, hombre y accesorios. Envíos a todo el país.">
+  <meta property="og:title" content="JuGD | Ropa deportiva online">
+  <meta property="og:description" content="Comprá indumentaria deportiva JuGD: tops, calzas, remeras, camperas y accesorios.">
+  <meta property="og:type" content="website">
+  <title>JuGD | Ropa deportiva online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="promo-bar">ENVÍO GRATIS A PARTIR DE $100.000</div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="JuGD inicio"><span class="brand-mark">J</span><span>JuGD</span></a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#ofertas">Ofertas</a><a href="#mujer">Mujer</a><a href="#hombre">Hombre</a><a href="#accesorios">Accesorios</a>
+    </nav>
+    <div class="header-actions">
+      <button class="primary-btn cart-open" aria-label="Abrir carrito">▣ <span class="cart-label">Carrito</span><span id="cart-count" class="cart-count">0</span></button>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Menú móvil">
+      <a href="#ofertas">Ofertas</a><a href="#mujer">Mujer</a><a href="#hombre">Hombre</a><a href="#accesorios">Accesorios</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="top" class="hero section-shell">
+      <div class="hero-copy">
+        <span class="eyebrow">Ropa que te mueve</span>
+        <h1><span class="gradient-text">Diseñada para rendir,</span><br>creada para destacar</h1>
+        <p>Indumentaria deportiva JuGD: telas respirables, máximo confort y calidad premium. Envíos a todo el país y pagos 100% seguros.</p>
+        <div class="hero-buttons"><a class="primary-btn" href="#ofertas">Ver ofertas</a><a class="outline-btn" href="#mujer">Ver colecciones</a></div>
+        <ul class="features">
+          <li><span>↗</span><div><b>Telas</b><small>respirables</small></div></li>
+          <li><span>♧</span><div><b>Envíos</b><small>a todo el país</small></div></li>
+          <li><span>✓</span><div><b>Pagos</b><small>100% seguros</small></div></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <video id="hero-video" class="hero-video" autoplay muted loop playsinline poster="assets/running-duo.jpg">
+          <source src="assets/video.mp4" type="video/mp4">
+        </video>
+        <div id="video-fallback" class="media-placeholder"><span class="play-icon">▶</span><b>JuGD · Ropa deportiva</b><small>Colocá tu video en assets/jugd-video.mp4</small></div>
+        <div class="stripe"></div>
+      </div>
+    </section>
+
+    <section id="ofertas" class="section-shell section-block">
+      <div class="offer-banner">
+        <div class="offer-banner-bg"></div><div class="offer-copy"><p class="section-kicker">Ofertas</p><h2>Hasta <span>30%</span> off</h2><p>Selección limitada de prendas de la temporada.</p></div>
+      </div>
+      <div class="section-heading"><div><h2>Carrusel de ofertas</h2><p>Elegí tus favoritos.</p></div><div class="carousel-controls"><button id="prev-offers" aria-label="Anterior">←</button><button id="next-offers" aria-label="Siguiente">→</button></div></div>
+      <div id="offers-track" class="offers-track"></div>
+    </section>
+
+    <section id="mujer" class="section-shell section-block">
+      <div class="collection-banner woman-banner"><div><h2>Mujer</h2><div class="short-line"></div><p>Tops, calzas y shorts pensados para entrenar sin límites.</p></div></div>
+      <div id="products-mujer" class="product-grid"></div>
+    </section>
+    <section id="hombre" class="section-shell section-block">
+      <div class="collection-banner man-banner reverse"><div><h2>Hombre</h2><div class="short-line"></div><p>Remeras, joggers y camperas con identidad JuGD.</p></div></div>
+      <div id="products-hombre" class="product-grid"></div>
+    </section>
+    <section id="accesorios" class="section-shell section-block">
+      <div class="collection-title"><h2>Accesorios</h2><p>Bolsos, gorras, medias y botellas para completar tu equipo.</p></div>
+      <div id="products-accesorios" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div><a class="brand" href="#top"><span class="brand-mark">J</span><span>JuGD</span></a><p>JuGD · Ropa deportiva. Diseño, calidad y pasión. Entrená tu mejor versión.</p></div>
+      <div><h3>Tienda</h3><a href="#ofertas">Ofertas</a><a href="#mujer">Colección Mujer</a><a href="#hombre">Colección Hombre</a><a href="#accesorios">Accesorios</a></div>
+      <div><h3>Contacto</h3><p>✉ hola@jugd.com.ar</p><p>☎ +54 388 000 0000</p><p>◎ @jugd.deportes</p></div>
+    </div>
+    <div class="copyright">© <span id="year"></span> JuGD. Todos los derechos reservados.</div>
+  </footer>
+
+  <div id="cart-overlay" class="cart-overlay" aria-hidden="true">
+    <button id="overlay-close" class="overlay-backdrop" aria-label="Cerrar carrito"></button>
+    <aside class="cart-drawer" aria-label="Carrito de compras">
+      <div class="drawer-header"><h2 id="drawer-title">Tu carrito (0)</h2><button id="close-cart" aria-label="Cerrar">✕</button></div>
+      <div id="cart-view" class="drawer-content"></div>
+    </aside>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="productos.js"></script><script src="script.js"></script>
+</body>
+</html>

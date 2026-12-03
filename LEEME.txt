@@ -1,0 +1,30 @@
+JuGD — versión HTML + CSS + JavaScript para Visual Studio Code
+
+CONTENIDO
+- index.html: estructura de la tienda
+- styles.css: diseño responsive y estilos
+- productos.js: catálogo de los 17 productos y sus precios/talles
+- script.js: tarjetas, selección de talles, carrusel y carrito
+- assets/: colocá aquí las imágenes y el video originales
+
+IMPORTANTE SOBRE LAS IMÁGENES
+El archivo original que compartiste contiene referencias a imágenes alojadas dentro de Lovable, pero no incluye los archivos de imagen/video. Por eso, para que la página se vea exactamente igual, copiá los archivos originales a la carpeta assets con estos nombres:
+logo.png (opcional; el encabezado usa un logo tipográfico de respaldo)
+top.jpg, calza.jpg, short.jpg, remera.png, campera.png, jogger.jpg,
+musculosa.jpg, top-energy.jpg, top-argentina.jpg, calza-argentina.jpg,
+short-sport.jpg, remera-running.jpg, bolso-training.jpg,
+medias-deportivas.jpg, gorra-argentina.jpg, cuello-multiuso.jpg,
+accesorios.jpg, running-duo.jpg, jugd-video.mp4.
+También podés agregar mujer-banner.jpg, hombre-banner.png y ofertas-banner.png si querés reemplazar los fondos CSS por tus imágenes originales.
+
+CÓMO ABRIR
+1. Descomprimí la carpeta.
+2. Abrí la carpeta JuGD_HTML_CSS_JS en Visual Studio Code.
+3. Instalá la extensión Live Server (si no la tenés).
+4. Hacé clic derecho en index.html y elegí "Open with Live Server".
+
+NOTAS
+- El catálogo conserva los 17 productos, categorías, precios y talles del código fuente.
+- El carrito y el formulario funcionan en el navegador, pero el checkout es una demostración: no cobra, no manda emails ni registra pedidos reales.
+- La conexión Shopify del código original no se incluye en esta versión sencilla de HTML/CSS/JS. Para pagos y pedidos reales se necesita integrar Shopify de forma segura.
+- El código original compartido incluye un token de Storefront de Shopify. Por seguridad, revisá/rotá ese token desde Shopify si es real y no lo publiques en repositorios.
